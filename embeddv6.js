@@ -149,13 +149,13 @@
       <div class="vx-header">
         <div class="vx-sub">I work at</div>
         <div class="vx-title">VORCINEX_STUDIO</div>
-        <div class="vx-sub">Experimental dev studio building systems, UI & tools.</div>
+        <div class="vx-sub">Devs..huh?</div>
       </div>
 
       <div class="vx-body">
         <div class="vx-members">
 
-          <div class="vx-member"><div class="vx-status"></div><div class="vx-meta"><div class="vx-name">Yocrrz</div><div class="vx-role">CEO/Backend</div></div></div>
+          <div class="vx-member"><div class="vx-status"></div><div class="vx-meta"><div class="vx-name">Yocrrz</div><div class="vx-role">Founder/Backend</div></div></div>
 
           <div class="vx-member"><div class="vx-status"></div><div class="vx-meta"><div class="vx-name">Abduhamid</div><div class="vx-role">Co-Founder/UE5</div></div></div>
 
@@ -163,11 +163,11 @@
 
           <div class="vx-member"><div class="vx-status"></div><div class="vx-meta"><div class="vx-name">Clint</div><div class="vx-role">Fullstack</div></div></div>
 
-          <div class="vx-member"><div class="vx-status"></div><div class="vx-meta"><div class="vx-name">Mehrscvx-member</div><div class="vx-role">Kotlin/Android</div></div></div>
+          <div class="vx-member"><div class="vx-status"></div><div class="vx-meta"><div class="vx-name">Mehrschad</div><div class="vx-role">Kotlin/Android</div></div></div>
 
         </div>
 
-        <a class="vx-btn" href="https://yocrrz.is-a.dev/VORCINEX" target="_blank">Visit Studio</a>
+        <a class="vx-btn" href="https://vorcinex.yocrrz.is-a.dev" target="_blank">Visit Studio</a>
         <div class="vx-close">Close</div>
       </div>
     `;
